@@ -1,27 +1,31 @@
 /* STYLES FOR THE NEURALRACK PEDAL - generated from the layout spec */
 
-.mod-pedal-neuralrack {
+@import url(/fonts/questrial/stylesheet.css);
+
+.mod-pedal-neuralrack{{{cns}}} {
     background-image:url(/resources/pedals/NeuralRack.png{{{ns}}});
+    background-position:center center;
+    background-repeat:no-repeat;
     background-size:604px 503px;
     width:604px;
     height:503px;
-    position:relative;
+    position:absolute;
 }
-.mod-pedal-neuralrack .mod-knob { position:absolute; overflow:hidden; }
-.mod-pedal-neuralrack .mod-knob-title { display:none; }
-.mod-pedal-neuralrack .mod-knob-image {
+.mod-pedal-neuralrack{{{cns}}} .mod-knob { position:absolute; overflow:hidden; }
+.mod-pedal-neuralrack{{{cns}}} .mod-knob-title { display:none; }
+.mod-pedal-neuralrack{{{cns}}} .mod-knob-image {
     background-image:url(/resources/knobs/knob_plain.png{{{ns}}});
     background-repeat:no-repeat;
 }
-.mod-pedal-neuralrack .mod-switch { position:absolute; }
-.mod-pedal-neuralrack .mod-switch-image { background-repeat:no-repeat; }
-.mod-pedal-neuralrack .mod-filerow {
+.mod-pedal-neuralrack{{{cns}}} .mod-switch { position:absolute; }
+.mod-pedal-neuralrack{{{cns}}} .mod-switch-image { background-repeat:no-repeat; }
+.mod-pedal-neuralrack{{{cns}}} .mod-filerow {
     position:absolute;
     font-family:'Questrial',sans-serif;
     font-size:13px;
     color:#cfcfcf;
 }
-.mod-pedal-neuralrack .mod-filerow .mod-enumerated-selected {
+.mod-pedal-neuralrack{{{cns}}} .mod-filerow .mod-enumerated-selected {
     background:#101010;
     border:1px solid #3a3a3a;
     border-radius:4px;
@@ -30,7 +34,7 @@
     text-overflow:ellipsis;
     white-space:nowrap;
 }
-.mod-pedal-neuralrack .mod-filerow .mod-enumerated-list {
+.mod-pedal-neuralrack{{{cns}}} .mod-filerow .mod-enumerated-list {
     display:none;
     position:absolute;
     z-index:60;
@@ -41,66 +45,66 @@
     border:1px solid #3a3a3a;
     color:#e0e0e0;
 }
-.mod-pedal-neuralrack .mod-filerow .mod-enumerated-list > div { padding:4px 10px; }
-.mod-pedal-neuralrack .mod-readout {
+.mod-pedal-neuralrack{{{cns}}} .mod-filerow .mod-enumerated-list > div { padding:4px 10px; }
+.mod-pedal-neuralrack{{{cns}}} .mod-readout {
     position:absolute;
     font-family:'Questrial',sans-serif;
     font-size:11px;
     color:#aaaaaa;
 }
-.mod-pedal-neuralrack .knob0 { left:517px; top:63px; width:38px; height:38px; }
-.mod-pedal-neuralrack .knob0 .mod-knob-image { width:38px; height:38px; background-size:auto 38px; }
-.mod-pedal-neuralrack .knob1 { left:431px; top:128px; width:54px; height:54px; }
-.mod-pedal-neuralrack .knob1 .mod-knob-image { width:54px; height:54px; background-size:auto 54px; }
-.mod-pedal-neuralrack .knob2 { left:509px; top:128px; width:54px; height:54px; }
-.mod-pedal-neuralrack .knob2 .mod-knob-image { width:54px; height:54px; background-size:auto 54px; }
-.mod-pedal-neuralrack .knob3 { left:223px; top:215px; width:50px; height:50px; }
-.mod-pedal-neuralrack .knob3 .mod-knob-image { width:50px; height:50px; background-size:auto 50px; }
-.mod-pedal-neuralrack .knob4 { left:282px; top:215px; width:50px; height:50px; }
-.mod-pedal-neuralrack .knob4 .mod-knob-image { width:50px; height:50px; background-size:auto 50px; }
-.mod-pedal-neuralrack .knob5 { left:340px; top:215px; width:50px; height:50px; }
-.mod-pedal-neuralrack .knob5 .mod-knob-image { width:50px; height:50px; background-size:auto 50px; }
-.mod-pedal-neuralrack .knob6 { left:399px; top:215px; width:50px; height:50px; }
-.mod-pedal-neuralrack .knob6 .mod-knob-image { width:50px; height:50px; background-size:auto 50px; }
-.mod-pedal-neuralrack .knob7 { left:457px; top:215px; width:50px; height:50px; }
-.mod-pedal-neuralrack .knob7 .mod-knob-image { width:50px; height:50px; background-size:auto 50px; }
-.mod-pedal-neuralrack .knob8 { left:516px; top:215px; width:50px; height:50px; }
-.mod-pedal-neuralrack .knob8 .mod-knob-image { width:50px; height:50px; background-size:auto 50px; }
-.mod-pedal-neuralrack .knob9 { left:431px; top:305px; width:54px; height:54px; }
-.mod-pedal-neuralrack .knob9 .mod-knob-image { width:54px; height:54px; background-size:auto 54px; }
-.mod-pedal-neuralrack .knob10 { left:509px; top:305px; width:54px; height:54px; }
-.mod-pedal-neuralrack .knob10 .mod-knob-image { width:54px; height:54px; background-size:auto 54px; }
-.mod-pedal-neuralrack .knob11 { left:73px; top:414px; width:50px; height:50px; }
-.mod-pedal-neuralrack .knob11 .mod-knob-image { width:50px; height:50px; background-size:auto 50px; }
-.mod-pedal-neuralrack .knob12 { left:515px; top:414px; width:50px; height:50px; }
-.mod-pedal-neuralrack .knob12 .mod-knob-image { width:50px; height:50px; background-size:auto 50px; }
-.mod-pedal-neuralrack .sw0 { left:48px; top:11px; width:42px; height:20px; }
-.mod-pedal-neuralrack .sw0 .mod-switch-image { width:42px; height:20px; background-image:url(/resources/switches/pill.png{{{ns}}}); background-size:auto 20px; }
-.mod-pedal-neuralrack .sw1 { left:495px; top:11px; width:42px; height:20px; }
-.mod-pedal-neuralrack .sw1 .mod-switch-image { width:42px; height:20px; background-image:url(/resources/switches/pill.png{{{ns}}}); background-size:auto 20px; }
-.mod-pedal-neuralrack .sw2 { left:30px; top:70px; width:26px; height:26px; }
-.mod-pedal-neuralrack .sw2 .mod-switch-image { width:26px; height:26px; background-image:url(/resources/switches/power.png{{{ns}}}); background-size:auto 26px; }
-.mod-pedal-neuralrack .sw3 { left:26px; top:234px; width:26px; height:26px; }
-.mod-pedal-neuralrack .sw3 .mod-switch-image { width:26px; height:26px; background-image:url(/resources/switches/power.png{{{ns}}}); background-size:auto 26px; }
-.mod-pedal-neuralrack .sw4 { left:37px; top:420px; width:20px; height:44px; }
-.mod-pedal-neuralrack .sw4 .mod-switch-image { width:20px; height:44px; background-image:url(/resources/switches/pill_v.png{{{ns}}}); background-size:auto 44px; }
-.mod-pedal-neuralrack .sw5 { left:62px; top:152px; width:38px; height:22px; }
-.mod-pedal-neuralrack .sw5 .mod-switch-image { width:38px; height:22px; background-image:url(/resources/switches/norm.png{{{ns}}}); background-size:auto 22px; }
-.mod-pedal-neuralrack .sw6 { left:392px; top:152px; width:22px; height:22px; }
-.mod-pedal-neuralrack .sw6 .mod-switch-image { width:22px; height:22px; background-image:url(/resources/switches/xbtn.png{{{ns}}}); background-size:auto 22px; }
-.mod-pedal-neuralrack .sw7 { left:62px; top:330px; width:38px; height:22px; }
-.mod-pedal-neuralrack .sw7 .mod-switch-image { width:38px; height:22px; background-image:url(/resources/switches/norm.png{{{ns}}}); background-size:auto 22px; }
-.mod-pedal-neuralrack .sw8 { left:392px; top:330px; width:22px; height:22px; }
-.mod-pedal-neuralrack .sw8 .mod-switch-image { width:22px; height:22px; background-image:url(/resources/switches/xbtn.png{{{ns}}}); background-size:auto 22px; }
-.mod-pedal-neuralrack .sw9 { left:478px; top:417px; width:22px; height:22px; }
-.mod-pedal-neuralrack .sw9 .mod-switch-image { width:22px; height:22px; background-image:url(/resources/switches/xbtn.png{{{ns}}}); background-size:auto 22px; }
-.mod-pedal-neuralrack .sw10 { left:478px; top:455px; width:22px; height:22px; }
-.mod-pedal-neuralrack .sw10 .mod-switch-image { width:22px; height:22px; background-image:url(/resources/switches/xbtn.png{{{ns}}}); background-size:auto 22px; }
-.mod-pedal-neuralrack .file0 { left:106px; top:150px; width:280px; }
-.mod-pedal-neuralrack .file1 { left:106px; top:328px; width:280px; }
-.mod-pedal-neuralrack .file2 { left:141px; top:415px; width:330px; }
-.mod-pedal-neuralrack .file3 { left:141px; top:453px; width:330px; }
-.mod-pedal-neuralrack .readout0 { left:168px; top:30px; }
-.mod-pedal-neuralrack .readout1 { left:455px; top:30px; }
-.mod-pedal-neuralrack .mod-pedal-input { position:absolute; left:-32px; top:231px; }
-.mod-pedal-neuralrack .mod-pedal-output { position:absolute; right:-32px; top:231px; }
+.mod-pedal-neuralrack{{{cns}}} .knob0 { left:517px; top:63px; width:38px; height:38px; }
+.mod-pedal-neuralrack{{{cns}}} .knob0 .mod-knob-image { width:38px; height:38px; background-size:auto 38px; }
+.mod-pedal-neuralrack{{{cns}}} .knob1 { left:431px; top:128px; width:54px; height:54px; }
+.mod-pedal-neuralrack{{{cns}}} .knob1 .mod-knob-image { width:54px; height:54px; background-size:auto 54px; }
+.mod-pedal-neuralrack{{{cns}}} .knob2 { left:509px; top:128px; width:54px; height:54px; }
+.mod-pedal-neuralrack{{{cns}}} .knob2 .mod-knob-image { width:54px; height:54px; background-size:auto 54px; }
+.mod-pedal-neuralrack{{{cns}}} .knob3 { left:223px; top:215px; width:50px; height:50px; }
+.mod-pedal-neuralrack{{{cns}}} .knob3 .mod-knob-image { width:50px; height:50px; background-size:auto 50px; }
+.mod-pedal-neuralrack{{{cns}}} .knob4 { left:282px; top:215px; width:50px; height:50px; }
+.mod-pedal-neuralrack{{{cns}}} .knob4 .mod-knob-image { width:50px; height:50px; background-size:auto 50px; }
+.mod-pedal-neuralrack{{{cns}}} .knob5 { left:340px; top:215px; width:50px; height:50px; }
+.mod-pedal-neuralrack{{{cns}}} .knob5 .mod-knob-image { width:50px; height:50px; background-size:auto 50px; }
+.mod-pedal-neuralrack{{{cns}}} .knob6 { left:399px; top:215px; width:50px; height:50px; }
+.mod-pedal-neuralrack{{{cns}}} .knob6 .mod-knob-image { width:50px; height:50px; background-size:auto 50px; }
+.mod-pedal-neuralrack{{{cns}}} .knob7 { left:457px; top:215px; width:50px; height:50px; }
+.mod-pedal-neuralrack{{{cns}}} .knob7 .mod-knob-image { width:50px; height:50px; background-size:auto 50px; }
+.mod-pedal-neuralrack{{{cns}}} .knob8 { left:516px; top:215px; width:50px; height:50px; }
+.mod-pedal-neuralrack{{{cns}}} .knob8 .mod-knob-image { width:50px; height:50px; background-size:auto 50px; }
+.mod-pedal-neuralrack{{{cns}}} .knob9 { left:431px; top:305px; width:54px; height:54px; }
+.mod-pedal-neuralrack{{{cns}}} .knob9 .mod-knob-image { width:54px; height:54px; background-size:auto 54px; }
+.mod-pedal-neuralrack{{{cns}}} .knob10 { left:509px; top:305px; width:54px; height:54px; }
+.mod-pedal-neuralrack{{{cns}}} .knob10 .mod-knob-image { width:54px; height:54px; background-size:auto 54px; }
+.mod-pedal-neuralrack{{{cns}}} .knob11 { left:73px; top:414px; width:50px; height:50px; }
+.mod-pedal-neuralrack{{{cns}}} .knob11 .mod-knob-image { width:50px; height:50px; background-size:auto 50px; }
+.mod-pedal-neuralrack{{{cns}}} .knob12 { left:515px; top:414px; width:50px; height:50px; }
+.mod-pedal-neuralrack{{{cns}}} .knob12 .mod-knob-image { width:50px; height:50px; background-size:auto 50px; }
+.mod-pedal-neuralrack{{{cns}}} .sw0 { left:48px; top:11px; width:42px; height:20px; }
+.mod-pedal-neuralrack{{{cns}}} .sw0 .mod-switch-image { width:42px; height:20px; background-image:url(/resources/switches/pill.png{{{ns}}}); background-size:auto 20px; }
+.mod-pedal-neuralrack{{{cns}}} .sw1 { left:495px; top:11px; width:42px; height:20px; }
+.mod-pedal-neuralrack{{{cns}}} .sw1 .mod-switch-image { width:42px; height:20px; background-image:url(/resources/switches/pill.png{{{ns}}}); background-size:auto 20px; }
+.mod-pedal-neuralrack{{{cns}}} .sw2 { left:30px; top:70px; width:26px; height:26px; }
+.mod-pedal-neuralrack{{{cns}}} .sw2 .mod-switch-image { width:26px; height:26px; background-image:url(/resources/switches/power.png{{{ns}}}); background-size:auto 26px; }
+.mod-pedal-neuralrack{{{cns}}} .sw3 { left:26px; top:234px; width:26px; height:26px; }
+.mod-pedal-neuralrack{{{cns}}} .sw3 .mod-switch-image { width:26px; height:26px; background-image:url(/resources/switches/power.png{{{ns}}}); background-size:auto 26px; }
+.mod-pedal-neuralrack{{{cns}}} .sw4 { left:37px; top:420px; width:20px; height:44px; }
+.mod-pedal-neuralrack{{{cns}}} .sw4 .mod-switch-image { width:20px; height:44px; background-image:url(/resources/switches/pill_v.png{{{ns}}}); background-size:auto 44px; }
+.mod-pedal-neuralrack{{{cns}}} .sw5 { left:62px; top:152px; width:38px; height:22px; }
+.mod-pedal-neuralrack{{{cns}}} .sw5 .mod-switch-image { width:38px; height:22px; background-image:url(/resources/switches/norm.png{{{ns}}}); background-size:auto 22px; }
+.mod-pedal-neuralrack{{{cns}}} .sw6 { left:392px; top:152px; width:22px; height:22px; }
+.mod-pedal-neuralrack{{{cns}}} .sw6 .mod-switch-image { width:22px; height:22px; background-image:url(/resources/switches/xbtn.png{{{ns}}}); background-size:auto 22px; }
+.mod-pedal-neuralrack{{{cns}}} .sw7 { left:62px; top:330px; width:38px; height:22px; }
+.mod-pedal-neuralrack{{{cns}}} .sw7 .mod-switch-image { width:38px; height:22px; background-image:url(/resources/switches/norm.png{{{ns}}}); background-size:auto 22px; }
+.mod-pedal-neuralrack{{{cns}}} .sw8 { left:392px; top:330px; width:22px; height:22px; }
+.mod-pedal-neuralrack{{{cns}}} .sw8 .mod-switch-image { width:22px; height:22px; background-image:url(/resources/switches/xbtn.png{{{ns}}}); background-size:auto 22px; }
+.mod-pedal-neuralrack{{{cns}}} .sw9 { left:478px; top:417px; width:22px; height:22px; }
+.mod-pedal-neuralrack{{{cns}}} .sw9 .mod-switch-image { width:22px; height:22px; background-image:url(/resources/switches/xbtn.png{{{ns}}}); background-size:auto 22px; }
+.mod-pedal-neuralrack{{{cns}}} .sw10 { left:478px; top:455px; width:22px; height:22px; }
+.mod-pedal-neuralrack{{{cns}}} .sw10 .mod-switch-image { width:22px; height:22px; background-image:url(/resources/switches/xbtn.png{{{ns}}}); background-size:auto 22px; }
+.mod-pedal-neuralrack{{{cns}}} .file0 { left:106px; top:150px; width:280px; }
+.mod-pedal-neuralrack{{{cns}}} .file1 { left:106px; top:328px; width:280px; }
+.mod-pedal-neuralrack{{{cns}}} .file2 { left:141px; top:415px; width:330px; }
+.mod-pedal-neuralrack{{{cns}}} .file3 { left:141px; top:453px; width:330px; }
+.mod-pedal-neuralrack{{{cns}}} .readout0 { left:168px; top:30px; }
+.mod-pedal-neuralrack{{{cns}}} .readout1 { left:455px; top:30px; }
+.mod-pedal-neuralrack{{{cns}}} .mod-pedal-input { position:absolute; left:-32px; top:231px; }
+.mod-pedal-neuralrack{{{cns}}} .mod-pedal-output { position:absolute; right:-32px; top:231px; }
