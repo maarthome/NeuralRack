@@ -337,6 +337,10 @@ ifeq ($(TARGET), Linux)
 	CFLAGS := -D_FORTIFY_SOURCE=2 -Wall -Wno-unused-result -fstack-protector -fvisibility=hidden \
 	-fdata-sections -Wl,--gc-sections -Wl,-z,relro,-z,now -Wl,--exclude-libs,ALL -DUSE_ATOM
 
+	TTLUPDATEMODGUI =  sed -i -e 's/guiext:ui <urn:brummer:neuralrack_ui> ;//' \
+	-e '/<urn:brummer:neuralrack_ui>/,/] ./d' \
+	-e '7d' ../bin/$(BUNDLE)/$(NAME).ttl
+
 else ifeq ($(TARGET), Windows)
 	VST3_BUNDLE := $(VST3_NAME).vst3/Contents/$(UNAME_M)-win/
 
@@ -364,6 +368,10 @@ else ifeq ($(TARGET), Windows)
 	TTLUPDATE = sed -i '/lv2:binary/ s/\.so/\.dll/ ' ../bin/$(BUNDLE)/manifest.ttl
 	TTLUPDATEGUI = sed -i '/a guiext:X11UI/ s/X11UI/WindowsUI/ ; /guiext:binary/ s/\.so/\.dll/ ' ../bin/$(BUNDLE)/$(NAME).ttl
 
+	TTLUPDATEMODGUI =  sed -i -e 's/guiext:ui <urn:brummer:neuralrack_ui> ;//' \
+	-e '/<urn:brummer:neuralrack_ui>/,/] ./d' \
+	-e '7d' ../bin/$(BUNDLE)/$(NAME).ttl
+
 endif
 
 ifneq ($(MAKECMDGOALS),install)
@@ -390,6 +398,44 @@ lv2: $(EXEC_NAME).$(LIB_EXT) $(EXEC_NAME)_ui.$(LIB_EXT)
 	@$(B_ECHO) "Create $(BUNDLE) $(reset)"
 	$(QUIET)mkdir -p ../bin/$(BUNDLE)
 	$(QUIET)cp $(LV2_DIR)*.ttl ../bin/$(BUNDLE)
+	$(QUIET)$(TTLUPDATE)
+	$(QUIET)$(TTLUPDATEGUI)
+	$(QUIET)cp ./*.$(LIB_EXT) ../bin/$(BUNDLE)
+	@if [ -f ../bin/$(BUNDLE)/$(EXEC_NAME).$(LIB_EXT) ]; then \
+		$(B_ECHO) "build finish, . . . $(reset)"; \
+	else \
+		$(R_ECHO) "Sorry, build fail$(reset)"; \
+	fi
+	@$(B_ECHO) "=================== DONE =======================$(reset)"
+
+# MOD GUI only (for a MOD device such as Dwarf or Duo, or a pi-Stomp):
+# ships modgui + the DSP, and strips the X11 UI from the ttl.
+mod: $(EXEC_NAME).$(LIB_EXT)
+
+	@$(B_ECHO) "Create $(BUNDLE) $(reset)"
+	$(QUIET)mkdir -p ../bin/$(BUNDLE)
+	$(QUIET)cp $(LV2_DIR)*.ttl ../bin/$(BUNDLE)
+	@$(B_ECHO) "Copy MOD UI to $(BUNDLE) $(reset)"
+	$(QUIET)cp -r ./mod/* ../bin/$(BUNDLE)
+	$(QUIET)$(TTLUPDATE)
+	$(QUIET)$(TTLUPDATEMODGUI)
+	$(QUIET)cp ./*.$(LIB_EXT) ../bin/$(BUNDLE)
+	@if [ -f ../bin/$(BUNDLE)/$(EXEC_NAME).$(LIB_EXT) ]; then \
+		$(B_ECHO) "build finish, . . . $(reset)"; \
+	else \
+		$(R_ECHO) "Sorry, build fail$(reset)"; \
+	fi
+	@$(B_ECHO) "=================== DONE =======================$(reset)"
+
+# MOD GUI *and* native X11 UI in one bundle - the useful one for a pi-Stomp
+# plus Zynthian/VNC from a single build.
+modapp: $(EXEC_NAME).$(LIB_EXT) $(EXEC_NAME)_ui.$(LIB_EXT)
+
+	@$(B_ECHO) "Create $(BUNDLE) $(reset)"
+	$(QUIET)mkdir -p ../bin/$(BUNDLE)
+	$(QUIET)cp $(LV2_DIR)*.ttl ../bin/$(BUNDLE)
+	@$(B_ECHO) "Copy MOD UI to $(BUNDLE) $(reset)"
+	$(QUIET)cp -r ./mod/* ../bin/$(BUNDLE)
 	$(QUIET)$(TTLUPDATE)
 	$(QUIET)$(TTLUPDATEGUI)
 	$(QUIET)cp ./*.$(LIB_EXT) ../bin/$(BUNDLE)
