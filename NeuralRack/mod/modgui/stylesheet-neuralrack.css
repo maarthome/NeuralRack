@@ -14,15 +14,15 @@
 .mod-pedal-neuralrack{{{cns}}} .mod-pedal-input,
 .mod-pedal-neuralrack{{{cns}}} .mod-pedal-output { top:231px; }
 .mod-pedal-neuralrack{{{cns}}} .mod-powerswitch {
-    position:absolute; left:548px; top:11px;
-    width:40px; height:20px; cursor:pointer; z-index:40;
+    position:absolute; left:495px; top:11px;
+    width:42px; height:20px; cursor:pointer; z-index:40;
 }
 .mod-pedal-neuralrack{{{cns}}} .mod-powerswitch-image {
     background-image:url(/resources/switches/pill.png{{{ns}}});
-    background-repeat:no-repeat; background-size:80px 20px;
-    background-position:0 0; width:40px; height:20px;
+    background-repeat:no-repeat; background-size:84px 20px;
+    background-position:0 0; width:42px; height:20px;
 }
-.mod-pedal-neuralrack{{{cns}}} .mod-powerswitch-image.on { background-position:-40px 0; }
+.mod-pedal-neuralrack{{{cns}}} .mod-powerswitch-image.on { background-position:-42px 0; }
 .mod-pedal-neuralrack{{{cns}}} .mod-powerswitch-image.off { background-position:0 0; }
 .mod-pedal-neuralrack{{{cns}}} .mod-knob { position:absolute; overflow:hidden; cursor:pointer; z-index:40; }
 .mod-pedal-neuralrack{{{cns}}} .mod-knob-title { display:none; }
@@ -106,46 +106,42 @@
 .mod-pedal-neuralrack{{{cns}}} .sw0 .mod-switch-image { width:42px; height:20px; background-image:url(/resources/switches/pill.png{{{ns}}}); background-size:84px 20px; }
 .mod-pedal-neuralrack{{{cns}}} .sw0 .mod-switch-image.on { background-position:-42px 0; }
 .mod-pedal-neuralrack{{{cns}}} .sw0 .mod-switch-image.off { background-position:0 0; }
-.mod-pedal-neuralrack{{{cns}}} .sw1 { left:495px; top:11px; width:42px; height:20px; }
-.mod-pedal-neuralrack{{{cns}}} .sw1 .mod-switch-image { width:42px; height:20px; background-image:url(/resources/switches/pill.png{{{ns}}}); background-size:84px 20px; }
-.mod-pedal-neuralrack{{{cns}}} .sw1 .mod-switch-image.on { background-position:-42px 0; }
+.mod-pedal-neuralrack{{{cns}}} .sw1 { left:30px; top:70px; width:26px; height:26px; }
+.mod-pedal-neuralrack{{{cns}}} .sw1 .mod-switch-image { width:26px; height:26px; background-image:url(/resources/switches/power.png{{{ns}}}); background-size:52px 26px; }
+.mod-pedal-neuralrack{{{cns}}} .sw1 .mod-switch-image.on { background-position:-26px 0; }
 .mod-pedal-neuralrack{{{cns}}} .sw1 .mod-switch-image.off { background-position:0 0; }
-.mod-pedal-neuralrack{{{cns}}} .sw2 { left:30px; top:70px; width:26px; height:26px; }
+.mod-pedal-neuralrack{{{cns}}} .sw2 { left:26px; top:234px; width:26px; height:26px; }
 .mod-pedal-neuralrack{{{cns}}} .sw2 .mod-switch-image { width:26px; height:26px; background-image:url(/resources/switches/power.png{{{ns}}}); background-size:52px 26px; }
 .mod-pedal-neuralrack{{{cns}}} .sw2 .mod-switch-image.on { background-position:-26px 0; }
 .mod-pedal-neuralrack{{{cns}}} .sw2 .mod-switch-image.off { background-position:0 0; }
-.mod-pedal-neuralrack{{{cns}}} .sw3 { left:26px; top:234px; width:26px; height:26px; }
-.mod-pedal-neuralrack{{{cns}}} .sw3 .mod-switch-image { width:26px; height:26px; background-image:url(/resources/switches/power.png{{{ns}}}); background-size:52px 26px; }
-.mod-pedal-neuralrack{{{cns}}} .sw3 .mod-switch-image.on { background-position:-26px 0; }
+.mod-pedal-neuralrack{{{cns}}} .sw3 { left:37px; top:420px; width:20px; height:44px; }
+.mod-pedal-neuralrack{{{cns}}} .sw3 .mod-switch-image { width:20px; height:44px; background-image:url(/resources/switches/pill_v.png{{{ns}}}); background-size:40px 44px; }
+.mod-pedal-neuralrack{{{cns}}} .sw3 .mod-switch-image.on { background-position:-20px 0; }
 .mod-pedal-neuralrack{{{cns}}} .sw3 .mod-switch-image.off { background-position:0 0; }
-.mod-pedal-neuralrack{{{cns}}} .sw4 { left:37px; top:420px; width:20px; height:44px; }
-.mod-pedal-neuralrack{{{cns}}} .sw4 .mod-switch-image { width:20px; height:44px; background-image:url(/resources/switches/pill_v.png{{{ns}}}); background-size:40px 44px; }
-.mod-pedal-neuralrack{{{cns}}} .sw4 .mod-switch-image.on { background-position:-20px 0; }
+.mod-pedal-neuralrack{{{cns}}} .sw4 { left:62px; top:152px; width:38px; height:22px; }
+.mod-pedal-neuralrack{{{cns}}} .sw4 .mod-switch-image { width:38px; height:22px; background-image:url(/resources/switches/norm.png{{{ns}}}); background-size:76px 22px; }
+.mod-pedal-neuralrack{{{cns}}} .sw4 .mod-switch-image.on { background-position:-38px 0; }
 .mod-pedal-neuralrack{{{cns}}} .sw4 .mod-switch-image.off { background-position:0 0; }
-.mod-pedal-neuralrack{{{cns}}} .sw5 { left:62px; top:152px; width:38px; height:22px; }
-.mod-pedal-neuralrack{{{cns}}} .sw5 .mod-switch-image { width:38px; height:22px; background-image:url(/resources/switches/norm.png{{{ns}}}); background-size:76px 22px; }
-.mod-pedal-neuralrack{{{cns}}} .sw5 .mod-switch-image.on { background-position:-38px 0; }
+.mod-pedal-neuralrack{{{cns}}} .sw5 { left:392px; top:152px; width:22px; height:22px; }
+.mod-pedal-neuralrack{{{cns}}} .sw5 .mod-switch-image { width:22px; height:22px; background-image:url(/resources/switches/xbtn.png{{{ns}}}); background-size:44px 22px; }
+.mod-pedal-neuralrack{{{cns}}} .sw5 .mod-switch-image.on { background-position:-22px 0; }
 .mod-pedal-neuralrack{{{cns}}} .sw5 .mod-switch-image.off { background-position:0 0; }
-.mod-pedal-neuralrack{{{cns}}} .sw6 { left:392px; top:152px; width:22px; height:22px; }
-.mod-pedal-neuralrack{{{cns}}} .sw6 .mod-switch-image { width:22px; height:22px; background-image:url(/resources/switches/xbtn.png{{{ns}}}); background-size:44px 22px; }
-.mod-pedal-neuralrack{{{cns}}} .sw6 .mod-switch-image.on { background-position:-22px 0; }
+.mod-pedal-neuralrack{{{cns}}} .sw6 { left:62px; top:330px; width:38px; height:22px; }
+.mod-pedal-neuralrack{{{cns}}} .sw6 .mod-switch-image { width:38px; height:22px; background-image:url(/resources/switches/norm.png{{{ns}}}); background-size:76px 22px; }
+.mod-pedal-neuralrack{{{cns}}} .sw6 .mod-switch-image.on { background-position:-38px 0; }
 .mod-pedal-neuralrack{{{cns}}} .sw6 .mod-switch-image.off { background-position:0 0; }
-.mod-pedal-neuralrack{{{cns}}} .sw7 { left:62px; top:330px; width:38px; height:22px; }
-.mod-pedal-neuralrack{{{cns}}} .sw7 .mod-switch-image { width:38px; height:22px; background-image:url(/resources/switches/norm.png{{{ns}}}); background-size:76px 22px; }
-.mod-pedal-neuralrack{{{cns}}} .sw7 .mod-switch-image.on { background-position:-38px 0; }
+.mod-pedal-neuralrack{{{cns}}} .sw7 { left:392px; top:330px; width:22px; height:22px; }
+.mod-pedal-neuralrack{{{cns}}} .sw7 .mod-switch-image { width:22px; height:22px; background-image:url(/resources/switches/xbtn.png{{{ns}}}); background-size:44px 22px; }
+.mod-pedal-neuralrack{{{cns}}} .sw7 .mod-switch-image.on { background-position:-22px 0; }
 .mod-pedal-neuralrack{{{cns}}} .sw7 .mod-switch-image.off { background-position:0 0; }
-.mod-pedal-neuralrack{{{cns}}} .sw8 { left:392px; top:330px; width:22px; height:22px; }
+.mod-pedal-neuralrack{{{cns}}} .sw8 { left:478px; top:417px; width:22px; height:22px; }
 .mod-pedal-neuralrack{{{cns}}} .sw8 .mod-switch-image { width:22px; height:22px; background-image:url(/resources/switches/xbtn.png{{{ns}}}); background-size:44px 22px; }
 .mod-pedal-neuralrack{{{cns}}} .sw8 .mod-switch-image.on { background-position:-22px 0; }
 .mod-pedal-neuralrack{{{cns}}} .sw8 .mod-switch-image.off { background-position:0 0; }
-.mod-pedal-neuralrack{{{cns}}} .sw9 { left:478px; top:417px; width:22px; height:22px; }
+.mod-pedal-neuralrack{{{cns}}} .sw9 { left:478px; top:455px; width:22px; height:22px; }
 .mod-pedal-neuralrack{{{cns}}} .sw9 .mod-switch-image { width:22px; height:22px; background-image:url(/resources/switches/xbtn.png{{{ns}}}); background-size:44px 22px; }
 .mod-pedal-neuralrack{{{cns}}} .sw9 .mod-switch-image.on { background-position:-22px 0; }
 .mod-pedal-neuralrack{{{cns}}} .sw9 .mod-switch-image.off { background-position:0 0; }
-.mod-pedal-neuralrack{{{cns}}} .sw10 { left:478px; top:455px; width:22px; height:22px; }
-.mod-pedal-neuralrack{{{cns}}} .sw10 .mod-switch-image { width:22px; height:22px; background-image:url(/resources/switches/xbtn.png{{{ns}}}); background-size:44px 22px; }
-.mod-pedal-neuralrack{{{cns}}} .sw10 .mod-switch-image.on { background-position:-22px 0; }
-.mod-pedal-neuralrack{{{cns}}} .sw10 .mod-switch-image.off { background-position:0 0; }
 .mod-pedal-neuralrack{{{cns}}} .file0 { left:106px; top:150px; width:280px; }
 .mod-pedal-neuralrack{{{cns}}} .file1 { left:106px; top:328px; width:280px; }
 .mod-pedal-neuralrack{{{cns}}} .file2 { left:141px; top:415px; width:330px; }
