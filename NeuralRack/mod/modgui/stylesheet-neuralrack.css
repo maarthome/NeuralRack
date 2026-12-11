@@ -34,7 +34,6 @@
 .mod-pedal-neuralrack{{{cns}}} .mod-switch-image { background-repeat:no-repeat; background-position:0 0; }
 .mod-pedal-neuralrack{{{cns}}} .mod-enumerated-group {
     position:absolute;
-    z-index:35;
 }
 .mod-pedal-neuralrack{{{cns}}} .mod-enumerated {
     position:initial;
