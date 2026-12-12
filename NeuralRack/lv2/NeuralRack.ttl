@@ -116,7 +116,7 @@ nrack:eqpos
    lv2:extensionData work:interface ,
                     state:interface ;
    lv2:minorVersion 4 ;
-   lv2:microVersion 3 ;
+   lv2:microVersion 4 ;
 
 guiext:ui <urn:brummer:neuralrack_ui> ;
 
@@ -353,13 +353,16 @@ The resulting latency will be reported to the host so that it could be compensat
       a lv2:InputPort ,
           lv2:ControlPort ;
       lv2:index 20 ;
-      lv2:portProperty lv2:integer ;
+      lv2:portProperty lv2:integer, lv2:enumeration ;
       lv2:symbol "buffered" ;
       lv2:name "Buffered" ;
       pg:group nrack:G0_Default ;
       lv2:default 0 ;
       lv2:minimum 0 ;
       lv2:maximum 2 ;
+      lv2:scalePoint [ rdfs:label "Off" ;       rdf:value 0 ] ;
+      lv2:scalePoint [ rdfs:label "1 Buffer" ;  rdf:value 1 ] ;
+      lv2:scalePoint [ rdfs:label "2 Buffers" ; rdf:value 2 ] ;
    ], [
       a lv2:AudioPort ,
            lv2:OutputPort ;

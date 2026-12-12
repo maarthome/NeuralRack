@@ -108,9 +108,7 @@
 .mod-pedal-neuralrack{{{cns}}} .knob12 { left:438px; top:352px; width:42px; height:42px; }
 .mod-pedal-neuralrack{{{cns}}} .knob12 .mod-knob-image { width:42px; height:42px; background-size:auto 42px; }
 .mod-pedal-neuralrack{{{cns}}} .sw0 { left:41px; top:9px; width:36px; height:17px; }
-.mod-pedal-neuralrack{{{cns}}} .sw0 .mod-switch-image { width:36px; height:17px; background-image:url(/resources/switches/pill.png{{{ns}}}); background-size:72px 17px; }
-.mod-pedal-neuralrack{{{cns}}} .sw0 .mod-switch-image.on { background-position:-36px 0; }
-.mod-pedal-neuralrack{{{cns}}} .sw0 .mod-switch-image.off { background-position:0 0; }
+.mod-pedal-neuralrack{{{cns}}} .sw0 .mod-switch-image { width:36px; height:17px; background-image:url(/resources/switches/pill3.png{{{ns}}}); background-size:108px 17px; }
 .mod-pedal-neuralrack{{{cns}}} .sw1 { left:26px; top:60px; width:22px; height:22px; }
 .mod-pedal-neuralrack{{{cns}}} .sw1 .mod-switch-image { width:22px; height:22px; background-image:url(/resources/switches/power.png{{{ns}}}); background-size:44px 22px; }
 .mod-pedal-neuralrack{{{cns}}} .sw1 .mod-switch-image.on { background-position:-22px 0; }
