@@ -34,9 +34,7 @@
 .mod-pedal-neuralrack{{{cns}}} .mod-switch-image { background-repeat:no-repeat; background-position:0 0; }
 .mod-pedal-neuralrack{{{cns}}} .mod-enumerated-group {
     position:absolute;
-    z-index:45;
 }
-.mod-pedal-neuralrack{{{cns}}} .mod-enumerated-group:hover { z-index:70; }
 .mod-pedal-neuralrack{{{cns}}} .mod-enumerated {
     position:initial;
     font-family:'Questrial',sans-serif;
@@ -68,6 +66,11 @@
     z-index:60 !important;
 }
 .mod-pedal-neuralrack{{{cns}}} .mod-enumerated .mod-enumerated-list > div { padding:3px 9px; }
+.mod-pedal-neuralrack{{{cns}}} .mod-enumerated .mod-browser-row {
+    color:#8fc2ea;
+    font-weight:bold;
+    background:rgba(255,255,255,.04);
+}
 .mod-pedal-neuralrack{{{cns}}} .mod-enumerated .mod-enumerated-list > div:hover {
     background-color:rgba(255,255,255,.2); cursor:pointer;
 }
@@ -144,9 +147,9 @@
 .mod-pedal-neuralrack{{{cns}}} .sw9 .mod-switch-image { width:19px; height:19px; background-image:url(/resources/switches/xbtn.png{{{ns}}}); background-size:38px 19px; }
 .mod-pedal-neuralrack{{{cns}}} .sw9 .mod-switch-image.on { background-position:-19px 0; }
 .mod-pedal-neuralrack{{{cns}}} .sw9 .mod-switch-image.off { background-position:0 0; }
-.mod-pedal-neuralrack{{{cns}}} .file0 { left:90px; top:128px; width:238px; }
-.mod-pedal-neuralrack{{{cns}}} .file1 { left:90px; top:279px; width:238px; }
-.mod-pedal-neuralrack{{{cns}}} .file2 { left:120px; top:353px; width:280px; }
-.mod-pedal-neuralrack{{{cns}}} .file3 { left:120px; top:385px; width:280px; }
+.mod-pedal-neuralrack{{{cns}}} .file0 { left:90px; top:128px; width:238px; z-index:56; }
+.mod-pedal-neuralrack{{{cns}}} .file1 { left:90px; top:279px; width:238px; z-index:55; }
+.mod-pedal-neuralrack{{{cns}}} .file2 { left:120px; top:353px; width:280px; z-index:54; }
+.mod-pedal-neuralrack{{{cns}}} .file3 { left:120px; top:385px; width:280px; z-index:53; }
 .mod-pedal-neuralrack{{{cns}}} .readout0 { left:155px; top:26px; }
 .mod-pedal-neuralrack{{{cns}}} .readout1 { left:403px; top:26px; }
