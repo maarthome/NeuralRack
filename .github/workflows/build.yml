@@ -2,128 +2,17 @@ name: build
 
 on:
   push:
+
 env:
   PAWPAW_SKIP_LV2: 0
 
 jobs:
-  linux:
-    strategy:
-      matrix:
-        target: [linux-x86_64]
-    runs-on: ubuntu-22.04
-    permissions:
-        contents: write
-    steps:
-      - uses: actions/checkout@v6
-        with:
-          submodules: recursive
-      - uses: distrho/dpf-makefile-action@v1
-        with:
-          target: ${{ matrix.target }}
-          extraargs: SSE_CFLAGS="" FFT_FLAG="" lv2
-          lto: false
-          pawpaw: true
-
-  linux-optimised:
-    strategy:
-      matrix:
-        target: [linux-x86_64]
-    runs-on: ubuntu-latest
-    permissions:
-        contents: write
-    steps:
-      - uses: actions/checkout@v6
-        with:
-          submodules: recursive
-      - uses: ./.github/actions
-        with:
-          target: ${{ matrix.target }}
-          postfix: -v3-lv2
-          extraargs: lv2
-          lto: false
-          pawpaw: true
-
-  linux-standalone:
-    strategy:
-      matrix:
-        target: [linux-x86_64]
-    runs-on: ubuntu-latest
-    permissions:
-        contents: write
-    steps:
-      - uses: actions/checkout@v6
-        with:
-          submodules: recursive
-      - uses: ./.github/actions
-        with:
-          target: ${{ matrix.target }}
-          postfix: -app
-          extraargs: standalone
-          lto: false
-          pawpaw: true
-
-  linux-clap:
-    strategy:
-      matrix:
-        target: [linux-x86_64]
-    runs-on: ubuntu-22.04
-    permissions:
-        contents: write
-    steps:
-      - uses: actions/checkout@v6
-        with:
-          submodules: recursive
-      - uses: distrho/dpf-makefile-action@v1
-        with:
-          target: ${{ matrix.target }}
-          suffix: -clap
-          extraargs: clap
-          lto: false
-          pawpaw: true
-
-  linux-vst2:
-    strategy:
-      matrix:
-        target: [linux-x86_64]
-    runs-on: ubuntu-22.04
-    permissions:
-        contents: write
-    steps:
-      - uses: actions/checkout@v6
-        with:
-          submodules: recursive
-      - uses: distrho/dpf-makefile-action@v1
-        with:
-          target: ${{ matrix.target }}
-          suffix: -vst2
-          extraargs: vst2
-          lto: false
-          pawpaw: true
-
-  linux-vst3:
-    strategy:
-      matrix:
-        target: [linux-x86_64]
-    runs-on: ubuntu-22.04
-    permissions:
-        contents: write
-    steps:
-      - uses: actions/checkout@v6
-        with:
-          submodules: recursive
-      - uses: distrho/dpf-makefile-action@v1
-        with:
-          target: ${{ matrix.target }}
-          suffix: -vst3
-          extraargs: vst3
-          lto: false
-          pawpaw: true
-
-  windows-optimised:
+  # LV2 with the MOD GUI inside - what MOD Desktop loads.
+  windows-lv2-modgui:
     strategy:
       matrix:
         target: [win64]
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     permissions:
         contents: write
     steps:
@@ -133,15 +22,17 @@ jobs:
       - uses: ./.github/actions
         with:
           target: ${{ matrix.target }}
-          postfix: -v3-lv2
-          extraargs: lv2
+          postfix: -modgui
+          extraargs: SSE_CFLAGS="" FFT_FLAG="" mod
           pawpaw: true
 
-  windows:
+  # Plain LV2, no MOD GUI. Upstream builds this one, so it is the fallback
+  # if the mod target turns out not to cross-compile.
+  windows-lv2:
     strategy:
       matrix:
         target: [win64]
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     permissions:
         contents: write
     steps:
@@ -153,88 +44,3 @@ jobs:
           target: ${{ matrix.target }}
           extraargs: SSE_CFLAGS="" FFT_FLAG="" lv2
           pawpaw: true
-
-  windows-standalone:
-    strategy:
-      matrix:
-        target: [win64]
-    runs-on: ubuntu-latest
-    permissions:
-        contents: write
-    steps:
-      - uses: actions/checkout@v6
-        with:
-          submodules: recursive
-      - uses: ./.github/actions
-        with:
-          target: ${{ matrix.target }}
-          postfix: -app
-          extraargs: standalone
-          pawpaw: true
-
-  windows-clap:
-    strategy:
-      matrix:
-        target: [win64]
-    runs-on: ubuntu-latest
-    permissions:
-        contents: write
-    steps:
-      - uses: actions/checkout@v6
-        with:
-          submodules: recursive
-      - uses: ./.github/actions
-        with:
-          target: ${{ matrix.target }}
-          postfix: -clap
-          extraargs: clap
-          pawpaw: true
-
-  windows-vst2:
-    strategy:
-      matrix:
-        target: [win64]
-    runs-on: ubuntu-latest
-    permissions:
-        contents: write
-    steps:
-      - uses: actions/checkout@v6
-        with:
-          submodules: recursive
-      - uses: ./.github/actions
-        with:
-          target: ${{ matrix.target }}
-          postfix: -vst2
-          extraargs: vst2
-          pawpaw: true
-
-  windows-vst3:
-    strategy:
-      matrix:
-        target: [win64]
-    runs-on: ubuntu-latest
-    permissions:
-        contents: write
-    steps:
-      - uses: actions/checkout@v6
-        with:
-          submodules: recursive
-      - uses: ./.github/actions
-        with:
-          target: ${{ matrix.target }}
-          postfix: -vst3
-          extraargs: vst3
-          pawpaw: true
-
-  source:
-    runs-on: ubuntu-22.04
-    permissions:
-        contents: write
-    steps:
-      - uses: actions/checkout@v6
-        with:
-          submodules: recursive
-      - uses: ./.github/actions
-        with:
-          target: source
-
