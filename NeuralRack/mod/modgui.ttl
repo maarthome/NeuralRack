@@ -133,5 +133,15 @@
             lv2:index 23 ;
             lv2:symbol "IrMode" ;
             lv2:name "IR Mode" ;
+        ] ,
+        [
+            lv2:index 24 ;
+            lv2:symbol "Knob6" ;
+            lv2:name "Mix" ;
+        ] ,
+        [
+            lv2:index 25 ;
+            lv2:symbol "Knob7" ;
+            lv2:name "Master" ;
         ] ;
     ] .

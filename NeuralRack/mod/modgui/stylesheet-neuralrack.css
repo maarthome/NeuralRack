@@ -160,6 +160,32 @@
 .mod-pedal-neuralrack{{{cns}}} .sw9 .mod-switch-image { width:19px; height:19px; background-image:url(/resources/switches/xbtn.png{{{ns}}}); background-size:38px 19px; }
 .mod-pedal-neuralrack{{{cns}}} .sw9 .mod-switch-image.on { background-position:-19px 0; }
 .mod-pedal-neuralrack{{{cns}}} .sw9 .mod-switch-image.off { background-position:0 0; }
+/* Mix mode shares the Stereo knobs' places: Gain (L)/Gain (R) step aside for
+   Mix/Master, and the labels painted on the plate are covered by these two,
+   since the plate can only carry one pair. */
+.mod-pedal-neuralrack{{{cns}}} .knob13 { left:62px; top:352px; width:42px; height:42px; display:none; }
+.mod-pedal-neuralrack{{{cns}}} .knob13 .mod-knob-image { width:42px; height:42px; background-size:auto 42px; }
+.mod-pedal-neuralrack{{{cns}}} .knob14 { left:438px; top:352px; width:42px; height:42px; display:none; }
+.mod-pedal-neuralrack{{{cns}}} .knob14 .mod-knob-image { width:42px; height:42px; background-size:auto 42px; }
+.mod-pedal-neuralrack{{{cns}}} .irlabel {
+    position:absolute;
+    display:none;
+    top:396px;
+    width:60px;
+    height:13px;
+    line-height:13px;
+    text-align:center;
+    background:#1a1a1a;
+    color:#e9ecef;
+    font-family:'Questrial',sans-serif;
+    font-size:10px;
+    font-weight:bold;
+    z-index:41;
+}
+.mod-pedal-neuralrack{{{cns}}} .irlabel-l { left:50px; }
+.mod-pedal-neuralrack{{{cns}}} .irlabel-r { left:428px; }
+/* placed by the script, from the property each row carries */
+.mod-pedal-neuralrack{{{cns}}} .file-slot { display:none; }
 .mod-pedal-neuralrack{{{cns}}} .file0 { left:90px; top:128px; width:238px; z-index:56; }
 .mod-pedal-neuralrack{{{cns}}} .file1 { left:90px; top:279px; width:238px; z-index:55; }
 .mod-pedal-neuralrack{{{cns}}} .file2 { left:120px; top:353px; width:280px; z-index:54; }

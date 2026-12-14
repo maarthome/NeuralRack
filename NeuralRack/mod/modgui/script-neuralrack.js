@@ -11,6 +11,41 @@ function (event, funcs)
             target.text (value.split('\\').pop().split('/').pop().substring(0, 48));
     }
 
+    // mod-ui numbers effect.parameters over every patch property the plugin
+    // has, so one new non-file property upstream shifts every file row into
+    // the wrong slot -- or off the plate altogether, which is what happened to
+    // the IR rows here. Each row is placed by its own property instead.
+    var SLOTS = {
+        'Neural_Model':  ['file0', 'SlotA'],
+        'Neural_Model1': ['file1', 'SlotB'],
+        'irfile':        ['file2', 'IrA'],
+        'irfile1':       ['file3', 'IrB']
+    };
+
+    function place_files (icon)
+    {
+        var q = window.jQuery || window.$;
+        if (!q) return;
+        icon.find ('.file-slot').each (function () {
+            var g = q(this);
+            var uri = g.find ('.mod-enumerated').attr ('mod-parameter-uri') || '';
+            var slot = SLOTS[uri.split ('#').pop ()];
+            if (!slot) return;          // a property this plate has no room for
+            g.addClass (slot[0]).show ();
+            g.find ('.mod-enumerated-selected').attr ('neuralrack-role', slot[1]);
+        });
+    }
+
+    // The Stereo/Mix switch: in Stereo the two knobs are Gain (L) and Gain (R),
+    // in Mix they are Mix and Master, in the same two places -- as in the
+    // native UI, which hides one pair and shows the other.
+    function set_irmode (icon, value)
+    {
+        var mix = value > 0.5;
+        icon.find ('.knob11, .knob12').toggle (!mix);
+        icon.find ('.knob13, .knob14, .irlabel').toggle (mix);
+    }
+
     // Folder browsing over MOD's flat file list, plus the folder button that
     // opens it: the native UI's folder button opens a file browser, so this one
     // opens the list on the folder of the loaded file.
@@ -160,7 +195,7 @@ function (event, funcs)
 
     if (event.type == 'start')
     {
-        try { setup_browser (event.icon); } catch (e) { }
+        try { place_files (event.icon); setup_browser (event.icon); } catch (e) { }
     }
     else if (event.type == 'change')
     {
@@ -173,6 +208,8 @@ function (event, funcs)
             set_path (event.icon, 'IrA', event.value, 'None');
         else if (event.uri == base + 'irfile1')
             set_path (event.icon, 'IrB', event.value, 'None');
+        else if (event.symbol == 'IrMode')
+            set_irmode (event.icon, event.value);
         else if (event.symbol == 'ms_latency')
             event.icon.find ('[neuralrack-role=latency]').text (event.value.toFixed(2) + ' ms');
         else if (event.symbol == 'Xrun')

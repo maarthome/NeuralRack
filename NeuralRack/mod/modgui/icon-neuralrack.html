@@ -133,11 +133,25 @@
         <div class="mod-switch-image" mod-role="input-control-port" mod-port-symbol="{{symbol}}" mod-widget="switch"></div>
     </div>
     {{/controls.22}}
+    {{#controls.24}}
+    <div class="mod-knob knob13" title="{{name}}">
+        <div class="mod-knob-image" mod-role="input-control-port" mod-port-symbol="{{symbol}}"></div>
+        <span class="mod-knob-title">{{name}}</span>
+    </div>
+    {{/controls.24}}
+    {{#controls.25}}
+    <div class="mod-knob knob14" title="{{name}}">
+        <div class="mod-knob-image" mod-role="input-control-port" mod-port-symbol="{{symbol}}"></div>
+        <span class="mod-knob-title">{{name}}</span>
+    </div>
+    {{/controls.25}}
+    <div class="irlabel irlabel-l">Mix</div>
+    <div class="irlabel irlabel-r">Master</div>
     {{#effect.parameters.0}}
     {{#path}}
-    <div class="mod-enumerated-group file0">
+    <div class="mod-enumerated-group file-slot">
         <div class="mod-enumerated" mod-role="input-parameter" mod-parameter-uri="{{uri}}" mod-widget="custom-select-path">
-            <div mod-role="input-parameter-value" neuralrack-role="SlotA" mod-parameter-uri="{{uri}}" class="mod-enumerated-selected">
+            <div mod-role="input-parameter-value" mod-parameter-uri="{{uri}}" class="mod-enumerated-selected">
                 None
             </div>
             <div class="mod-enumerated-list">
@@ -151,9 +165,9 @@
     {{/effect.parameters.0}}
     {{#effect.parameters.1}}
     {{#path}}
-    <div class="mod-enumerated-group file1">
+    <div class="mod-enumerated-group file-slot">
         <div class="mod-enumerated" mod-role="input-parameter" mod-parameter-uri="{{uri}}" mod-widget="custom-select-path">
-            <div mod-role="input-parameter-value" neuralrack-role="SlotB" mod-parameter-uri="{{uri}}" class="mod-enumerated-selected">
+            <div mod-role="input-parameter-value" mod-parameter-uri="{{uri}}" class="mod-enumerated-selected">
                 None
             </div>
             <div class="mod-enumerated-list">
@@ -167,9 +181,9 @@
     {{/effect.parameters.1}}
     {{#effect.parameters.2}}
     {{#path}}
-    <div class="mod-enumerated-group file2">
+    <div class="mod-enumerated-group file-slot">
         <div class="mod-enumerated" mod-role="input-parameter" mod-parameter-uri="{{uri}}" mod-widget="custom-select-path">
-            <div mod-role="input-parameter-value" neuralrack-role="IrA" mod-parameter-uri="{{uri}}" class="mod-enumerated-selected">
+            <div mod-role="input-parameter-value" mod-parameter-uri="{{uri}}" class="mod-enumerated-selected">
                 None
             </div>
             <div class="mod-enumerated-list">
@@ -183,9 +197,9 @@
     {{/effect.parameters.2}}
     {{#effect.parameters.3}}
     {{#path}}
-    <div class="mod-enumerated-group file3">
+    <div class="mod-enumerated-group file-slot">
         <div class="mod-enumerated" mod-role="input-parameter" mod-parameter-uri="{{uri}}" mod-widget="custom-select-path">
-            <div mod-role="input-parameter-value" neuralrack-role="IrB" mod-parameter-uri="{{uri}}" class="mod-enumerated-selected">
+            <div mod-role="input-parameter-value" mod-parameter-uri="{{uri}}" class="mod-enumerated-selected">
                 None
             </div>
             <div class="mod-enumerated-list">
@@ -197,6 +211,70 @@
     </div>
     {{/path}}
     {{/effect.parameters.3}}
+    {{#effect.parameters.4}}
+    {{#path}}
+    <div class="mod-enumerated-group file-slot">
+        <div class="mod-enumerated" mod-role="input-parameter" mod-parameter-uri="{{uri}}" mod-widget="custom-select-path">
+            <div mod-role="input-parameter-value" mod-parameter-uri="{{uri}}" class="mod-enumerated-selected">
+                None
+            </div>
+            <div class="mod-enumerated-list">
+                {{#files}}
+                <div mod-role="enumeration-option" mod-parameter-value="{{fullname}}">{{basename}}</div>
+                {{/files}}
+            </div>
+        </div>
+    </div>
+    {{/path}}
+    {{/effect.parameters.4}}
+    {{#effect.parameters.5}}
+    {{#path}}
+    <div class="mod-enumerated-group file-slot">
+        <div class="mod-enumerated" mod-role="input-parameter" mod-parameter-uri="{{uri}}" mod-widget="custom-select-path">
+            <div mod-role="input-parameter-value" mod-parameter-uri="{{uri}}" class="mod-enumerated-selected">
+                None
+            </div>
+            <div class="mod-enumerated-list">
+                {{#files}}
+                <div mod-role="enumeration-option" mod-parameter-value="{{fullname}}">{{basename}}</div>
+                {{/files}}
+            </div>
+        </div>
+    </div>
+    {{/path}}
+    {{/effect.parameters.5}}
+    {{#effect.parameters.6}}
+    {{#path}}
+    <div class="mod-enumerated-group file-slot">
+        <div class="mod-enumerated" mod-role="input-parameter" mod-parameter-uri="{{uri}}" mod-widget="custom-select-path">
+            <div mod-role="input-parameter-value" mod-parameter-uri="{{uri}}" class="mod-enumerated-selected">
+                None
+            </div>
+            <div class="mod-enumerated-list">
+                {{#files}}
+                <div mod-role="enumeration-option" mod-parameter-value="{{fullname}}">{{basename}}</div>
+                {{/files}}
+            </div>
+        </div>
+    </div>
+    {{/path}}
+    {{/effect.parameters.6}}
+    {{#effect.parameters.7}}
+    {{#path}}
+    <div class="mod-enumerated-group file-slot">
+        <div class="mod-enumerated" mod-role="input-parameter" mod-parameter-uri="{{uri}}" mod-widget="custom-select-path">
+            <div mod-role="input-parameter-value" mod-parameter-uri="{{uri}}" class="mod-enumerated-selected">
+                None
+            </div>
+            <div class="mod-enumerated-list">
+                {{#files}}
+                <div mod-role="enumeration-option" mod-parameter-value="{{fullname}}">{{basename}}</div>
+                {{/files}}
+            </div>
+        </div>
+    </div>
+    {{/path}}
+    {{/effect.parameters.7}}
     <div class="mod-pedal-input">
         {{#effect.ports.audio.input}}
         <div class="mod-input mod-input-disconnected" title="{{name}}" mod-role="input-audio-port" mod-port-symbol="{{symbol}}">
